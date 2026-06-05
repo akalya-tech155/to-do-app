@@ -1,0 +1,9 @@
+
+
+Self Introduction:
+
+“My name is Akalya. I am passionate about software testing and web development.
+have been learning technologies such as JavaScript, TypeScript, and Playwright for test automation.
+I enjoy understanding how applications work and identifying issues to improve quality.
+I am continuously improving my skills through practice and real-time problem solving, and 
+I am looking forward to building my career in the software testing domain.”
